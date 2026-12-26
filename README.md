@@ -1,8 +1,21 @@
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/f2d75d24-33f1-4148-9c05-608916dface8">
+    <img src="https://github.com/user-attachments/assets/afbf2bc2-8026-4a1c-a6ee-93e6d3627c51" width="100%" alt="Claude Codex Bridge. Switch agents. Keep your place. Watch the 24-second demo.">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/f2d75d24-33f1-4148-9c05-608916dface8"><strong>&#9654; Watch the 24-second demo</strong></a> &nbsp; &middot; &nbsp;
+  <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge.zip"><strong>Download the portable ZIP</strong></a> &nbsp; &middot; &nbsp;
+  <a href="#install-or-update">Install or update</a> &nbsp; &middot; &nbsp;
+  <a href="#what-changes">What changes</a>
+</p>
+
+https://github.com/user-attachments/assets/f2d75d24-33f1-4148-9c05-608916dface8
+
 # Claude Codex Bridge
 
 Switch between Claude Code and Codex on the same computer, even if one runs out of quota mid-task. Both agents share a short Markdown handoff with the goal, what changed, what was tested and what to do next. If the last session ended abruptly, the receiving agent can check Git, Obsidian notes and a short excerpt from local session history.
-
-**[Download the portable ZIP](https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge.zip)** · [Install or update](#install-or-update) · [What changes](#what-changes)
 
 The bridge runs locally using the Python standard library. It never launches the other agent, calls a model API, edits session databases or requests an extra model turn. The active agent uses its usual quota to read notes, work and write the checkpoint.
 
