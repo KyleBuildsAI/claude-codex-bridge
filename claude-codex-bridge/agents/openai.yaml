@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Codex Bridge"
+  short_description: "Resume project work across Claude Code and Codex"
+  default_prompt: "Use $claude-codex-bridge to continue this project and automatically set up handoffs in both directions."
