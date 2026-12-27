@@ -3,8 +3,8 @@
 <p align="center">Hit a limit in Claude Code or Codex? Pick up where you left off in the other app.</p>
 
 <p align="center">
-  <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge-Windows.zip"><strong>Easy install for Windows</strong></a> &nbsp; &middot; &nbsp;
-  <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge.zip"><strong>Skill only</strong></a>
+  <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge.zip"><strong>Install skill</strong></a> &nbsp; &middot; &nbsp;
+  <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge-Windows.zip"><strong>Easy install for Windows</strong></a>
 </p>
 
 <p align="center">
@@ -16,8 +16,8 @@
 https://github.com/user-attachments/assets/f2d75d24-33f1-4148-9c05-608916dface8
 
 <p align="center">
-  <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge-Windows.zip"><strong>Easy install for Windows</strong></a> &nbsp; &middot; &nbsp;
-  <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge.zip"><strong>Skill only</strong></a>
+  <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge.zip"><strong>Install skill</strong></a> &nbsp; &middot; &nbsp;
+  <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge-Windows.zip"><strong>Easy install for Windows</strong></a>
 </p>
 
 Both apps use a shared note in your project to remember what's done and what's next.
