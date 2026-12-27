@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "project-bridge",
+  "version": "0.2.0",
+  "description": "Continue a project in Claude Code or Codex with a shared handoff note."
+}

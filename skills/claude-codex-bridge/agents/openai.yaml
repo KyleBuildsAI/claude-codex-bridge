@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Codex Bridge"
+  short_description: "Pick up a project in Claude Code or Codex"
+  default_prompt: "Use $claude-codex-bridge to continue this project where I left off."
