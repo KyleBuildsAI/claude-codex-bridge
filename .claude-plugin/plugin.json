@@ -1,6 +1,6 @@
 {
   "name": "project-bridge",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Continue a project in Claude Code or Codex with a shared handoff note.",
   "author": {
     "name": "KyleBuildsAI"
