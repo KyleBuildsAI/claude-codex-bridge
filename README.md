@@ -1,15 +1,14 @@
+<h1 align="center">Claude Codex Bridge</h1>
+
+<p align="center">Hit a limit in Claude Code or Codex? Pick up where you left off in the other app.</p>
+
 <p align="center">
   <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge.zip"><strong>Download ZIP</strong></a> &nbsp; &middot; &nbsp;
-  <a href="#install-or-update">How to install</a> &nbsp; &middot; &nbsp;
-  <a href="#demo"><strong>&#9654; Watch the 24-second demo</strong></a> &nbsp; &middot; &nbsp;
-  <a href="#how-to-switch">How to switch</a> &nbsp; &middot; &nbsp;
-  <a href="#what-changes">What changes</a>
+  <a href="#install-or-update">How to install</a>
 </p>
 
 <p align="center">
-  <a href="#demo">
-    <img src="https://github.com/user-attachments/assets/afbf2bc2-8026-4a1c-a6ee-93e6d3627c51" width="100%" alt="Claude Codex Bridge. Switch agents. Keep your place. Watch the 24-second demo.">
-  </a>
+  <img src="https://github.com/user-attachments/assets/afbf2bc2-8026-4a1c-a6ee-93e6d3627c51" width="100%" alt="Claude Codex Bridge. Switch agents. Keep your place.">
 </p>
 
 <a name="demo"></a>
@@ -18,19 +17,10 @@ https://github.com/user-attachments/assets/f2d75d24-33f1-4148-9c05-608916dface8
 
 <p align="center">
   <a href="https://github.com/KyleBuildsAI/claude-codex-bridge/releases/latest/download/Claude-Codex-Bridge.zip"><strong>Download ZIP</strong></a> &nbsp; &middot; &nbsp;
-  <a href="#install-or-update">How to install</a> &nbsp; &middot; &nbsp;
-  <a href="#demo"><strong>&#9654; Watch the 24-second demo</strong></a> &nbsp; &middot; &nbsp;
-  <a href="#how-to-switch">How to switch</a> &nbsp; &middot; &nbsp;
-  <a href="#what-changes">What changes</a>
+  <a href="#install-or-update">How to install</a>
 </p>
 
-# Claude Codex Bridge
-
-**Hit your limit in Claude Code? Pick up the same project in Codex.** When you want to go back, use the same steps in reverse.
-
-A shared note tells both apps what you're trying to do, what's finished and what to do next. Your files stay in the same folder on your computer.
-
-You use the plan for the app you're working in. If you have credits left in the other app, you can switch without buying more. The bridge never asks the app you left to write a summary.
+Both apps read the same short note about your goal, progress and next step. Your files stay in one folder. If you have credits left in the other app, you can keep working without buying more.
 
 ## Install or update
 
@@ -46,7 +36,15 @@ for both Codex and Claude Code. Verify both copies and
 tell me if anything is missing.
 ```
 
-Once both copies are verified, open **your project folder** and start a new chat. To update later, repeat these steps with the latest ZIP.
+<a name="use-it"></a>
+
+**Once installed**, open your project folder in either app and paste this into a new chat. Only let one app edit the project at a time.
+
+```text
+Use Claude Codex Bridge to continue this project.
+```
+
+The same request works in both directions. To update the bridge, repeat the installation steps with the latest ZIP.
 
 <details>
 <summary>Prefer to install it yourself? Windows PowerShell instructions</summary>
@@ -61,55 +59,32 @@ Look for `verified` followed by two folder locations, one for each app. To check
 
 </details>
 
-<a name="use-it"></a>
+<details>
+<summary>Common questions</summary>
 
-## How to switch
+**Already out of credits?** Open the project in the other app. The bridge can check your files, notes and recent messages from a matching chat on this computer. It may miss work that was never saved.
 
-1. **Let the first app finish or stop it.** If it already hit a limit, go straight to step 2. Let only one app edit the project at a time.
-2. **Open the same project folder in the other app.** For example, if Claude Code stopped, open that folder in Codex.
-3. **Paste this into a new chat.** Use the same request in either direction.
+**Can't find a project?** Ask for it by name, then confirm the folder. For example, "Use Claude Codex Bridge to find my project called Luna and continue it."
 
-```text
-Use Claude Codex Bridge to continue this project.
-```
+**Do I need Obsidian?** No. If you use it, the bridge can read relevant notes. Tell the app where to find them if they're outside the project folder.
 
-The first time you use the bridge in a project, it sets up both directions. The app checks the files, tells you where work stopped and picks up the next task. You can switch back whenever you're ready.
-
-**Just want an update?** Use this request to check progress without changing files or setting up the bridge in that project.
+**Just want a progress update?** Paste this into the chat.
 
 ```text
 Use Claude Codex Bridge to tell me where we left off.
 Don't change anything.
 ```
 
-## Common questions
+**Sharing your project?** Check the shared note (`HANDOFF.md`) for private details first. You can also ask the app to skip chat history and use only project files and notes.
 
-### What if I already ran out of credits?
-
-You can [switch right away](#how-to-switch). Even if the first app didn't leave a note, the other app can check project files, notes and a few recent messages saved on this computer. It may miss work that was never saved.
-
-### What if I can't find the folder?
-
-Ask by name. For example, "Use Claude Codex Bridge to find my project called Luna and continue it." Confirm the folder before work starts. If the search misses it, give the app the full folder location.
-
-### Do I need Obsidian?
-
-No. If you keep notes in Obsidian, the bridge can find a folder of notes (a vault) inside your project. If your notes live elsewhere, tell the app where to look. If it finds several vaults, it will ask which one to use.
-
-## What changes
-
-- **In your project**, the bridge creates a shared note called `HANDOFF.md` and adds instructions for both apps to read it first. The app you're using updates the note as it finishes tasks and before it stops.
-- **On your computer**, the bridge remembers which folders and notes go together. It reads relevant Obsidian notes without editing them.
-- **In your chats**, each app keeps its own history. To recover interrupted work, the app you switch to can read a short excerpt from a previous chat for that project. It doesn't copy the whole conversation into the note.
-
-**Before sharing your project**, read the handoff for anything private. If you want to keep an earlier chat private, ask the app to skip chat history and use only project files and notes.
-
-**To disconnect a project**, open its folder and paste this request into either app.
+**Want to disconnect a project?** Open its folder and paste this into either app.
 
 ```text
 Disconnect Claude Codex Bridge from this project.
 Keep my handoff note.
 ```
+
+</details>
 
 ## Technical details
 
